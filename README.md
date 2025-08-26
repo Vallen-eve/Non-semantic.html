@@ -38,8 +38,8 @@
         </div>
         
         <div style="text-align:
- center; background-color:
- #f2f2f2; padding: 10px;">
+ center; 
+ 
             <p>&copy; 2021 My
  Website. All Rights Reserved.</p>
         </div>
