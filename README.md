@@ -35,13 +35,9 @@
  elit. Duis vel ligula nec sem
  mattis consectetur. Aliquam erat
  volutpat.</p>
-        </div>
         
-        <div style="text-align:
- center; 
- 
-            <p>&copy; 2021 My
- Website. All Rights Reserved.</p>
+        
+   <p> Website. All Rights Reserved.</p>
         </div>
     </div>
  </body>
