@@ -41,8 +41,7 @@
  center; background-color:
  #f2f2f2; padding: 10px;">
             <p>&copy; 2021 My
- Website. All Rights Reserved.</
- p>
+ Website. All Rights Reserved.</p>
         </div>
     </div>
  </body>
